@@ -1,9 +1,27 @@
 ---
 name: miraclus-3d
-description: Use when working with 3D models or CAD drawings through the Miraclus MCP server (mcp__miraclus__geometry_* tools) - making a 3D model from a product photo or a description, changing one, exporting it for 3ds Max, Blender, AutoCAD, the web or 3D printing, a product 360 or turntable, a walkthrough of a floor plan (DWG or DXF), an off-plan property film, or when someone hands over a .max, .skp or .rvt file. Also when deciding whether an ad should go through 3D at all.
+description: Use when working with 3D models or CAD drawings through a Miraclus MCP server (mcp__miraclus-<workspace>__geometry_* tools, one server per workspace) - making a 3D model from a product photo or a description, changing one, exporting it for 3ds Max, Blender, AutoCAD, the web or 3D printing, a product 360 or turntable, a walkthrough of a floor plan (DWG or DXF), an off-plan property film, or when someone hands over a .max, .skp or .rvt file. Also when deciding whether an ad should go through 3D at all.
 ---
 
 # Miraclus 3D
+
+## Which Miraclus server
+
+Each Miraclus workspace is its own MCP server, so tool names carry the workspace:
+`mcp__miraclus-<workspace>__<area>_<action>`. On this setup:
+
+| Server | Workspace |
+|---|---|
+| `miraclus-products` | Products |
+| `miraclus-products-sumair` | Products (another member) |
+| `miraclus-mimi-bioshop` | Mimi's Bioshop |
+| `miraclus-open-mall` | Open Mall |
+| `miraclus-halo-g700` | Halo G700 |
+
+Pick the server whose workspace holds the brand you are working on, and use only that one for the
+whole task; never mix workspaces. If unsure, call `members_my_workspaces` on a server to see its
+workspace, or ask. Where only one Miraclus server is set up it may still be named plain
+`miraclus` (`mcp__miraclus__…`). Tool names below are written without the prefix.
 
 ## Overview
 

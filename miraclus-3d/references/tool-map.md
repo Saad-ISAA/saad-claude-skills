@@ -1,6 +1,6 @@
-# Tool map: Miraclus 3D (`mcp__miraclus__*`)
+# Tool map: Miraclus 3D (`mcp__miraclus-<workspace>__*`)
 
-All of these work in the token's workspace. Ids are library asset ids.
+All of these work in the server's workspace (one Miraclus server per workspace; see SKILL.md). Ids are library asset ids.
 
 ## Reading (free)
 

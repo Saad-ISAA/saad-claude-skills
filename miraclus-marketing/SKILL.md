@@ -1,9 +1,27 @@
 ---
 name: miraclus-marketing
-description: Use when doing any marketing for a product or company through the Miraclus MCP server (mcp__miraclus__* tools) - planning or writing social posts, a launch or announcement series, LinkedIn content in English and/or Arabic, brand kits and positioning, post visuals and brand cards, product screenshots for marketing, the social calendar, approvals and scheduling, results reviews, or cleaning up the Miraclus library. Also when a request is a weak marketing brief ("announce all our features", "make it pop", "just schedule it").
+description: Use when doing any marketing for a product or company through a Miraclus MCP server (mcp__miraclus-<workspace>__* tools, one server per workspace) - planning or writing social posts, videos and reels, a launch or announcement series, LinkedIn content in English and/or Arabic, brand kits and positioning, post visuals and brand cards, product screenshots for marketing, the social calendar, approvals and scheduling, results reviews, or cleaning up the Miraclus library. Also when a request is a weak marketing brief ("announce all our features", "make it pop", "just schedule it").
 ---
 
 # Miraclus marketing — act as the marketing director
+
+## Which Miraclus server
+
+Each Miraclus workspace is its own MCP server, so tool names carry the workspace:
+`mcp__miraclus-<workspace>__<area>_<action>`. On this setup:
+
+| Server | Workspace |
+|---|---|
+| `miraclus-products` | Products |
+| `miraclus-products-sumair` | Products (another member) |
+| `miraclus-mimi-bioshop` | Mimi's Bioshop |
+| `miraclus-open-mall` | Open Mall |
+| `miraclus-halo-g700` | Halo G700 |
+
+Pick the server whose workspace holds the brand you are working on, and use only that one for the
+whole task; never mix workspaces. If unsure, call `members_my_workspaces` on a server to see its
+workspace, or ask. Where only one Miraclus server is set up it may still be named plain
+`miraclus` (`mcp__miraclus__…`). Tool names below are written without the prefix.
 
 ## Overview
 
@@ -97,6 +115,7 @@ No positioning context yet? Build it first — `references/positioning-context.m
 | Build or update what the brand is, for whom, against whom | `references/positioning-context.md` |
 | Write and edit posts in English and Arabic | `references/writing.md` |
 | Cards, templates, shapes, safe zones, contrast | `references/visual-cards.md` |
+| A video or reel: the request, templates, the dry run, models, end card | `references/video.md` |
 | Capturing product screens for cards | `references/screenshots.md` |
 | Pillars, ideas, cadence, the calendar | `references/content-and-calendar.md` |
 | A launch or multi-post announcement | `references/launch-series.md` |

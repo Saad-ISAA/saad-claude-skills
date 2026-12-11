@@ -1,6 +1,6 @@
 # Miraclus tool map — by job
 
-Tool names are `mcp__miraclus__<area>_<action>`. Most write tools take their fields inside
+Tool names are `mcp__miraclus-<workspace>__<area>_<action>` (one server per workspace; see "Which Miraclus server" in SKILL.md). Most write tools take their fields inside
 `params`. The server's own guide is `guides_read {"slug": "mcp"}` — read it once per session when
 the tools may have changed; it is generated from the live server.
 
